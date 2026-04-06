@@ -1,4 +1,3 @@
-````markdown
 # 🎧 Spotify Mental Health Analyzer
 
 An interactive, data-driven web dashboard built with Python and Streamlit. This application applies advanced statistical modeling and machine learning techniques to the Kaggle "Mental Health and Music" dataset to explore the relationship between music listening habits and mental health outcomes.
@@ -39,9 +38,6 @@ spotify-mental-health-ui/
 ├── requirements.txt         # Dependencies
 └── README.md
 ```
-````
-
----
 
 ## ⚙️ Installation & Setup
 
